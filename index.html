@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern To-Do List</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Tasks <span class="highlight">Done</span></h1>
+            <p class="subtitle">Stay organized, stay creative.</p>
+        </header>
+
+        <div class="input-section">
+            <div class="input-wrapper">
+                <input type="text" id="todo-input" placeholder="What needs to be done?">
+                <button id="add-btn" aria-label="Add task"><i class="fas fa-plus"></i></button>
+            </div>
+        </div>
+
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All <span class="count">0</span></button>
+            <button class="filter-btn" data-filter="active">Active <span class="count">0</span></button>
+            <button class="filter-btn" data-filter="completed">Completed <span class="count">0</span></button>
+        </div>
+
+        <ul id="todo-list" class="todo-list">
+            <!-- Tasks will be injected here by JS -->
+        </ul>
+        
+        <div class="stats">
+            <span id="items-left">0 items left</span>
+            <button id="clear-completed">Clear Completed</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
